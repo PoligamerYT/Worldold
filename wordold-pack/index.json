@@ -1,0 +1,1086 @@
+{
+  "abridged": {
+    "aliases": {
+      "abridged-2.0.0-forge-1.20.1.jar": [
+        "d64f9c5d70aa808771770cc7b7f4490f225e646db3c81ae0080cbc6b4a5429af"
+      ]
+    },
+    "sha256": "d64f9c5d70aa808771770cc7b7f4490f225e646db3c81ae0080cbc6b4a5429af"
+  },
+  "alltheleaks": {
+    "aliases": {
+      "alltheleaks-1.1.6-1.20.1-forge.jar": [
+        "6f5ad3c243b7425e181a61e973d31c7c415dd467e49638d3c5c2ffd25142dca0"
+      ]
+    },
+    "sha256": "6f5ad3c243b7425e181a61e973d31c7c415dd467e49638d3c5c2ffd25142dca0"
+  },
+  "appleskin": {
+    "aliases": {
+      "appleskin-forge-mc1.20.1-2.5.1.jar": [
+        "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+      ]
+    },
+    "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+  },
+  "architectury": {
+    "aliases": {
+      "architectury-9.2.14-forge.jar": [
+        "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+      ]
+    },
+    "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+  },
+  "artifacts": {
+    "aliases": {
+      "artifacts-forge-9.5.20.jar": [
+        "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4"
+      ]
+    },
+    "sha256": "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4"
+  },
+  "asyncparticles": {
+    "aliases": {},
+    "sha256": "e53677e65b9f94439ada2b6e43eb963a0a33520251686c30d5d6d93709bc327a"
+  },
+  "badoptimizations": {
+    "aliases": {
+      "BadOptimizations-3.0.1-1.20.1.jar": [
+        "7df548380c3ee25108bb18b0d52354387ab1ec95808b85b3b478ed1c6d3279df"
+      ]
+    },
+    "sha256": "7df548380c3ee25108bb18b0d52354387ab1ec95808b85b3b478ed1c6d3279df"
+  },
+  "baguettelib": {
+    "aliases": {
+      "baguettelib-1.20.1-Forge-2.0.7.jar": [
+        "ee4f97eff5bba00e37ea1ab72608b8fdf65964741eaf29a91b030bc5a80dbc9b"
+      ]
+    },
+    "sha256": "ee4f97eff5bba00e37ea1ab72608b8fdf65964741eaf29a91b030bc5a80dbc9b"
+  },
+  "bettercombat": {
+    "aliases": {},
+    "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1"
+  },
+  "bhc": {
+    "aliases": {
+      "baubley-heart-canisters-1.20.1-1.2.0.jar": [
+        "0bc56a648bb4f5d61a1eb6ddf4539736a64da250c58385d543c0ebbb1ee0cc2f"
+      ]
+    },
+    "sha256": "0bc56a648bb4f5d61a1eb6ddf4539736a64da250c58385d543c0ebbb1ee0cc2f"
+  },
+  "big_lost_city": {
+    "aliases": {
+      "big_lost_city-1.0.1-forge-1.20.1.jar": [
+        "adb106da24d02280218e3ae0839f10545996479b29c3aec40c8eaaf03e1235f2"
+      ]
+    },
+    "sha256": "adb106da24d02280218e3ae0839f10545996479b29c3aec40c8eaaf03e1235f2"
+  },
+  "born_in_chaos_v1": {
+    "aliases": {},
+    "sha256": "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d"
+  },
+  "boss_checklist": {
+    "aliases": {
+      "boss_checklist-forge-5.2.0.jar": [
+        "9645c5ea69db31f266894044c1a18955a4fd11ab8c1ca40026e33f25024648a0"
+      ]
+    },
+    "sha256": "9645c5ea69db31f266894044c1a18955a4fd11ab8c1ca40026e33f25024648a0"
+  },
+  "bunker_down": {
+    "aliases": {},
+    "sha256": "109d5e0f09edc39364bd59fdd816f3a8861762392ba159dbcd2baf26e8be6d6e"
+  },
+  "c2meforge": {
+    "aliases": {
+      "c2meforge-0.2.0-forge.9.9.6-all.jar": [
+        "e73681883b2c867049800f8b2f7bdcbbbda6c9a44eb5e165c0513914364abfc6"
+      ]
+    },
+    "sha256": "e73681883b2c867049800f8b2f7bdcbbbda6c9a44eb5e165c0513914364abfc6"
+  },
+  "cataclysm_integrated_compat": {
+    "aliases": {
+      "cataclysm_integrated_compat-1.0.1.jar": [
+        "a8f3a010e18193acda2c31c659daf89a34a61dc766d3d264e45c3c58bd13da40"
+      ]
+    },
+    "sha256": "a8f3a010e18193acda2c31c659daf89a34a61dc766d3d264e45c3c58bd13da40"
+  },
+  "cataclysmiccombat": {
+    "aliases": {
+      "cataclysmiccombat-1.4.1-1.20.1.jar": [
+        "9a32d91de2aa9cb474c2045a2327efe061c1423b1a5f85ae23989cce78c0850c"
+      ]
+    },
+    "sha256": "9a32d91de2aa9cb474c2045a2327efe061c1423b1a5f85ae23989cce78c0850c"
+  },
+  "cccbridge": {
+    "aliases": {
+      "cccbridge-mc1.20.1-v1.7.1-forge.jar": [
+        "3a2deed262d2eec51123946c9fda83894434e0d4fc42ccb92a92bc10495eeea6"
+      ]
+    },
+    "sha256": "3a2deed262d2eec51123946c9fda83894434e0d4fc42ccb92a92bc10495eeea6"
+  },
+  "citadel": {
+    "aliases": {
+      "citadel-2.6.3-1.20.1.jar": [
+        "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
+      ]
+    },
+    "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
+  },
+  "cloth_config": {
+    "aliases": {
+      "cloth-config-11.1.136-forge.jar": [
+        "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+      ]
+    },
+    "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+  },
+  "cold_sweat": {
+    "aliases": {
+      "ColdSweat-2.4.5.jar": [
+        "ffc9b21804ae8dd66bfdb57136c62dd77716a21d01a3841453920dc2119e6f1f"
+      ]
+    },
+    "sha256": "ffc9b21804ae8dd66bfdb57136c62dd77716a21d01a3841453920dc2119e6f1f"
+  },
+  "collective": {
+    "aliases": {
+      "collective-1.20.1-8.88.jar": [
+        "3aee63a5c09252bf5ac05bcba66ad91fbbd2ec2ef9fce6456ef5f339115f7b0a"
+      ]
+    },
+    "sha256": "3aee63a5c09252bf5ac05bcba66ad91fbbd2ec2ef9fce6456ef5f339115f7b0a"
+  },
+  "compasstomapxaeros": {
+    "aliases": {
+      "compass-to-map-xaero-0.1.3-forge-1.20.1.jar": [
+        "86054b39cb6a2665f0fde7aab0d0e9da0916bc1bbc00c3284b3864c897edca3a"
+      ]
+    },
+    "sha256": "86054b39cb6a2665f0fde7aab0d0e9da0916bc1bbc00c3284b3864c897edca3a"
+  },
+  "computercraft": {
+    "aliases": {
+      "cc-tweaked-1.20.1-forge-1.122.0.jar": [
+        "4a559841ed40c832979c1799e98a3466a62192d7ac6321faac6c27c09907168f"
+      ]
+    },
+    "sha256": "4a559841ed40c832979c1799e98a3466a62192d7ac6321faac6c27c09907168f"
+  },
+  "controlling": {
+    "aliases": {
+      "Controlling-forge-1.20.1-12.0.2.jar": [
+        "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944"
+      ]
+    },
+    "sha256": "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944"
+  },
+  "copycats": {
+    "aliases": {},
+    "sha256": "684a7a65a576d84bee4250b3cc10ddcaa66958cee05b541b1cd99df8bdc0185e"
+  },
+  "corgilib": {
+    "aliases": {
+      "Corgilib-Forge-1.20.1-4.0.3.6.jar": [
+        "6f337ceae789bd31f39c0c4e1bfa1bc094dbfcc2d8e4eee3c8b6f50750891298"
+      ]
+    },
+    "sha256": "6f337ceae789bd31f39c0c4e1bfa1bc094dbfcc2d8e4eee3c8b6f50750891298"
+  },
+  "corpse": {
+    "aliases": {
+      "corpse-forge-1.20.1-1.0.23.jar": [
+        "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c"
+      ]
+    },
+    "sha256": "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c"
+  },
+  "corpsecurioscompat": {
+    "aliases": {
+      "corpsecurioscompat-1.20.1-Forge-4.2.1.jar": [
+        "e175615cfc77c09b29c1312d9f93cc1e624523c589bb3eb8bfdaebcaeee7c6a9"
+      ]
+    },
+    "sha256": "e175615cfc77c09b29c1312d9f93cc1e624523c589bb3eb8bfdaebcaeee7c6a9"
+  },
+  "crash_assistant": {
+    "aliases": {
+      "CrashAssistant-forge-1.19-1.20.1-1.11.12.jar": [
+        "398fd4dd2c2d51e801f83e1a2dd30a9ddda5d40d520b28cc5fe7682972ba1f7e"
+      ]
+    },
+    "sha256": "398fd4dd2c2d51e801f83e1a2dd30a9ddda5d40d520b28cc5fe7682972ba1f7e"
+  },
+  "create": {
+    "aliases": {
+      "create-1.20.1-6.0.8.jar": [
+        "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+      ]
+    },
+    "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+  },
+  "create_cities_subways": {
+    "aliases": {
+      "create-lost-cities-subways-1.20.1-1.1.1.jar": [
+        "6964dd0f69dd2283781aa1d404ef75cbf3112c78ea14795478a4148814a03329"
+      ]
+    },
+    "sha256": "6964dd0f69dd2283781aa1d404ef75cbf3112c78ea14795478a4148814a03329"
+  },
+  "create_cold_sweat": {
+    "aliases": {
+      "create_cold_sweat-1.1.2.jar": [
+        "a6a799830c93713eb729b7e6c22bc15a9b69d792e8ae55b6dbd18e0c9f758240"
+      ]
+    },
+    "sha256": "a6a799830c93713eb729b7e6c22bc15a9b69d792e8ae55b6dbd18e0c9f758240"
+  },
+  "create_wizardry": {
+    "aliases": {
+      "create_wizardry-1.20.1-0.4.2.jar": [
+        "961c6fb4dc19892052f9af625679849c222bbc8813a9a610e1e201e63ce965d9"
+      ]
+    },
+    "sha256": "961c6fb4dc19892052f9af625679849c222bbc8813a9a610e1e201e63ce965d9"
+  },
+  "createaddition": {
+    "aliases": {
+      "createaddition-1.20.1-1.3.3.jar": [
+        "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+      ]
+    },
+    "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+  },
+  "createbigcannons": {
+    "aliases": {
+      "createbigcannons-5.11.4-mc.1.20.1-forge.jar": [
+        "11845f0d79a9014977f667a57b14d0527928bee8b66bc6b50bedcc29ee81878a"
+      ]
+    },
+    "sha256": "11845f0d79a9014977f667a57b14d0527928bee8b66bc6b50bedcc29ee81878a"
+  },
+  "creativecore": {
+    "aliases": {
+      "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar": [
+        "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676"
+      ]
+    },
+    "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676"
+  },
+  "culllessleaves": {
+    "aliases": {
+      "CullLessLeaves-Reforged-1.20.1-1.0.5.jar": [
+        "b91ca5cd028b1c919e28851b984edd61874d44ad8038cdeee87315d2656cb292"
+      ]
+    },
+    "sha256": "b91ca5cd028b1c919e28851b984edd61874d44ad8038cdeee87315d2656cb292"
+  },
+  "cupboard": {
+    "aliases": {
+      "cupboard-1.20.1-4.2.jar": [
+        "6a384b880c2429e017f83657438e1fc00d091592cc2860d6d2986094bac5d48f"
+      ]
+    },
+    "sha256": "6a384b880c2429e017f83657438e1fc00d091592cc2860d6d2986094bac5d48f"
+  },
+  "curios": {
+    "aliases": {},
+    "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+  },
+  "curioslot": {
+    "aliases": {
+      "CurioSlot.jar": [
+        "99035d46500d104f0cd24f523de6bdb15c291b49aee45fb28d63fd17c91ec9c6"
+      ]
+    },
+    "sha256": "99035d46500d104f0cd24f523de6bdb15c291b49aee45fb28d63fd17c91ec9c6"
+  },
+  "curiouslanterns": {
+    "aliases": {
+      "curiouslanterns-1.20.1-1.3.7.jar": [
+        "41231ccafb467b76fcf1ddd163925e66366844b190d72d4d36c7133903a25f92"
+      ]
+    },
+    "sha256": "41231ccafb467b76fcf1ddd163925e66366844b190d72d4d36c7133903a25f92"
+  },
+  "dataanchor": {
+    "aliases": {
+      "Data_Anchor-forge-1.20.1-1.0.0.24.jar": [
+        "0f9b60913d7f06c907d8d3cf1de433285c79eb195aaf90d63d145e0fb4387bcd"
+      ]
+    },
+    "sha256": "0f9b60913d7f06c907d8d3cf1de433285c79eb195aaf90d63d145e0fb4387bcd"
+  },
+  "deeper_and_darker_to_cataclysm": {
+    "aliases": {
+      "deeper_and_darker_to_cataclysm-withtools-forge-1.20.1.jar": [
+        "8a8acece0707d6946de5c92ea9b1418b04b8393722ecd3049840d09d61354bbf"
+      ]
+    },
+    "sha256": "8a8acece0707d6946de5c92ea9b1418b04b8393722ecd3049840d09d61354bbf"
+  },
+  "deeperdarker": {
+    "aliases": {
+      "deeperdarker-forge-1.20.1-1.3.3.jar": [
+        "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455"
+      ]
+    },
+    "sha256": "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455"
+  },
+  "durabilitytooltip": {
+    "aliases": {
+      "durabilitytooltip-1.2.0-forge-mc1.20.jar": [
+        "7f5fdc5174d80d0d28a1ba1b2bd8e039f7693a91c93013a7bcdb76ed4d885b91"
+      ]
+    },
+    "sha256": "7f5fdc5174d80d0d28a1ba1b2bd8e039f7693a91c93013a7bcdb76ed4d885b91"
+  },
+  "embeddium": {
+    "aliases": {},
+    "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+  },
+  "endrem": {
+    "aliases": {
+      "endrem_forge-5.3.3-R-1.20.1.jar": [
+        "19295ca4a798f2e813f359fa376f586bc57fadacd78b7e32440257f9f8bf2557"
+      ]
+    },
+    "sha256": "19295ca4a798f2e813f359fa376f586bc57fadacd78b7e32440257f9f8bf2557"
+  },
+  "enhancedcelestials2core": {
+    "aliases": {
+      "Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4.jar": [
+        "6c039a553a5b91d3e3e862fa455b58ba405bae5a396dfd70c985ce787d8ea57a"
+      ]
+    },
+    "sha256": "6c039a553a5b91d3e3e862fa455b58ba405bae5a396dfd70c985ce787d8ea57a"
+  },
+  "enhancedcelestials2defaultlunarevents": {
+    "aliases": {
+      "Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar": [
+        "f9adb3caf4d866613f41e36b548565c2eab4aeaaba19cea5fcd241e68e56ad8d"
+      ]
+    },
+    "sha256": "f9adb3caf4d866613f41e36b548565c2eab4aeaaba19cea5fcd241e68e56ad8d"
+  },
+  "entityculling": {
+    "aliases": {
+      "entityculling-forge-1.12.2-mc1.20.1.jar": [
+        "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
+      ]
+    },
+    "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
+  },
+  "explorerscompass": {
+    "aliases": {
+      "ExplorersCompass-1.20.1-1.4.0-forge.jar": [
+        "0d9a7705f39a9eac19c33e0fbe5422280048991a341dc0d9471bff32111c502c"
+      ]
+    },
+    "sha256": "0d9a7705f39a9eac19c33e0fbe5422280048991a341dc0d9471bff32111c502c"
+  },
+  "fancy_entity_renderer": {
+    "aliases": {
+      "fancy-entity-renderer-forge-1.20.1-0.4.6.jar": [
+        "32b499b24d9bce56023179774ede3077266a581fb88206762b9a88d16b652af7"
+      ]
+    },
+    "sha256": "32b499b24d9bce56023179774ede3077266a581fb88206762b9a88d16b652af7"
+  },
+  "fancymenu": {
+    "aliases": {
+      "fancymenu_forge_3.11.0_MC_1.20.1.jar": [
+        "c24fe00352e6e5ddcc8b5997d108dc1b8aa72c728612310de2c8d0f88c4c97be"
+      ]
+    },
+    "sha256": "c24fe00352e6e5ddcc8b5997d108dc1b8aa72c728612310de2c8d0f88c4c97be"
+  },
+  "farmersdelight": {
+    "aliases": {
+      "FarmersDelight-1.20.1-1.3.4.jar": [
+        "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
+      ]
+    },
+    "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
+  },
+  "fastipping": {
+    "aliases": {
+      "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar": [
+        "559115ba1031affa8733c89c4558f44cc97471210f28de7437270684b4242f7a"
+      ]
+    },
+    "sha256": "559115ba1031affa8733c89c4558f44cc97471210f28de7437270684b4242f7a"
+  },
+  "fastsuite": {
+    "aliases": {
+      "FastSuite-1.20.1-5.1.2.jar": [
+        "5e05cb3ce05785a0061a41b7a83443074a6c26dd7d9db75c453fa2487481d54e"
+      ]
+    },
+    "sha256": "5e05cb3ce05785a0061a41b7a83443074a6c26dd7d9db75c453fa2487481d54e"
+  },
+  "ferritecore": {
+    "aliases": {
+      "ferritecore-6.0.1-forge.jar": [
+        "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+      ]
+    },
+    "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+  },
+  "flerovium": {
+    "aliases": {
+      "flerovium-forge-1.20.1-1.2.19-all.jar": [
+        "d61acdac6509bae8e5a962876cb623d451fd625eb105a16e020d160de5635b25"
+      ]
+    },
+    "sha256": "d61acdac6509bae8e5a962876cb623d451fd625eb105a16e020d160de5635b25"
+  },
+  "foglooksgoodnow": {
+    "aliases": {
+      "foglooksgoodnow-1.0.1.jar": [
+        "af93bf7962d9ea05c8e0bb984c0b5ee3de7bed880e4c71740fc9d16d87d45d00"
+      ]
+    },
+    "sha256": "af93bf7962d9ea05c8e0bb984c0b5ee3de7bed880e4c71740fc9d16d87d45d00"
+  },
+  "foxy_jumpscare": {
+    "aliases": {
+      "foxy_jumpscare-0.1-1.20.1.jar": [
+        "cc5fd6601978099ad0a66065604fe7c7fd7fc137c23689987df6e190a96c41e0"
+      ]
+    },
+    "sha256": "cc5fd6601978099ad0a66065604fe7c7fd7fc137c23689987df6e190a96c41e0"
+  },
+  "framework": {
+    "aliases": {
+      "framework-forge-1.20.1-0.8.0.jar": [
+        "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0"
+      ]
+    },
+    "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0"
+  },
+  "fzzy_config": {
+    "aliases": {},
+    "sha256": "c4acf6fd3ce66ff28050dd9fdbff25c407f98a4911311ff3f59d651acccc9575"
+  },
+  "geckolib": {
+    "aliases": {
+      "geckolib-forge-1.20.1-4.8.6.jar": [
+        "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
+      ]
+    },
+    "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
+  },
+  "gemrender": {
+    "aliases": {
+      "gemrender-0.1.22.jar": [
+        "48630d9760d5c026b054e3ed8572d9301945b26a08d241e4ba12dc97635de2fe"
+      ]
+    },
+    "sha256": "48630d9760d5c026b054e3ed8572d9301945b26a08d241e4ba12dc97635de2fe"
+  },
+  "gnetum": {
+    "aliases": {
+      "gnetum-2.5.2-1.20.1-forge.jar": [
+        "bee35b3a7cae8a0a1859e6cee8ba108a7a230969bf4c6478616faf7f4d7857d9"
+      ]
+    },
+    "sha256": "bee35b3a7cae8a0a1859e6cee8ba108a7a230969bf4c6478616faf7f4d7857d9"
+  },
+  "golemcore": {
+    "aliases": {
+      "golemcore-forge-1.0.7-1.20.1.jar": [
+        "0faf8305a5c43df1afe0fab4d58996962ec69b714b37ce7a3966f211c10a2762"
+      ]
+    },
+    "sha256": "0faf8305a5c43df1afe0fab4d58996962ec69b714b37ce7a3966f211c10a2762"
+  },
+  "gpu_tape": {
+    "aliases": {
+      "GPUTape-1.18x-1.21x-1.0.5.1-forge.jar": [
+        "73b92c4f1d4bf3a99320ae9f936698974cbee44caf278d3a349f172ec85dcb17"
+      ]
+    },
+    "sha256": "73b92c4f1d4bf3a99320ae9f936698974cbee44caf278d3a349f172ec85dcb17"
+  },
+  "gpumemleakfix": {
+    "aliases": {
+      "gpumemleakfix-1.20.1-1.8.jar": [
+        "a7019442f1b07b1a4a875fe404d04d162905cc7fd42e0b3c843aefc7b39efc46"
+      ]
+    },
+    "sha256": "a7019442f1b07b1a4a875fe404d04d162905cc7fd42e0b3c843aefc7b39efc46"
+  },
+  "guardvillagers": {
+    "aliases": {
+      "guardvillagers-1.20.1-1.6.19.jar": [
+        "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3"
+      ]
+    },
+    "sha256": "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3"
+  },
+  "hbm": {
+    "aliases": {
+      "hbm-forge-1.0.7-1.20.1.jar": [
+        "af81e864a5bf6965ee48eab72a0dff813bedf94dd3c224781fe1d7276039918a"
+      ]
+    },
+    "sha256": "af81e864a5bf6965ee48eab72a0dff813bedf94dd3c224781fe1d7276039918a"
+  },
+  "hot_and_cold_curios": {
+    "aliases": {
+      "HotandColdCurios-v1.4.1_forge-1.20.1.jar": [
+        "add93f0b0eb739e6929a5abd4b064f92b428bded65ef7f03690979f5ddede974"
+      ]
+    },
+    "sha256": "add93f0b0eb739e6929a5abd4b064f92b428bded65ef7f03690979f5ddede974"
+  },
+  "ice_and_fire_spellbooks": {
+    "aliases": {
+      "ice_and_fire_spellbooks-2.3.2-1.20.1.jar": [
+        "c15f6234274407976c791f2d1b3776d0aacc5138341aaf81367bd9e47a7f13a5"
+      ]
+    },
+    "sha256": "c15f6234274407976c791f2d1b3776d0aacc5138341aaf81367bd9e47a7f13a5"
+  },
+  "iceandfire": {
+    "aliases": {
+      "iceandfire-2.1.13-1.20.1-beta-5.jar": [
+        "2b80245fc9b7d6fdc61d71f9892f4c6114eb7f303f65634845aaab25f84d1e82"
+      ]
+    },
+    "sha256": "2b80245fc9b7d6fdc61d71f9892f4c6114eb7f303f65634845aaab25f84d1e82"
+  },
+  "iceandfirebettercombat": {
+    "aliases": {
+      "iceandfirebettercombat1.20.1-1.0.1.jar": [
+        "de5bd8b59c10470dfb862508bd024cf89a17c11a36df4fd8f441782e186718dc"
+      ]
+    },
+    "sha256": "de5bd8b59c10470dfb862508bd024cf89a17c11a36df4fd8f441782e186718dc"
+  },
+  "iceberg": {
+    "aliases": {
+      "Iceberg-1.20.1-forge-1.1.25.jar": [
+        "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
+      ]
+    },
+    "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
+  },
+  "immediatelyfast": {
+    "aliases": {},
+    "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035"
+  },
+  "intentionalgamedesign": {
+    "aliases": {
+      "intentionalgamedesign.jar": [
+        "7f770621445039eceecf9af7791fd2ff6ec7af7dad082641ff022430a6e6c071"
+      ]
+    },
+    "sha256": "7f770621445039eceecf9af7791fd2ff6ec7af7dad082641ff022430a6e6c071"
+  },
+  "irons_lib": {
+    "aliases": {
+      "irons_lib-1.20.1-2.4.0.jar": [
+        "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d"
+      ]
+    },
+    "sha256": "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d"
+  },
+  "irons_spellbooks": {
+    "aliases": {
+      "irons_spellbooks-1.20.1-3.16.4.jar": [
+        "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c"
+      ]
+    },
+    "sha256": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c"
+  },
+  "itemborders": {
+    "aliases": {
+      "ItemBorders-1.20.1-forge-1.2.2.jar": [
+        "23710606b68c5367ef28d2efa55d8efc4a7d1df8ac1f232e4327977cd1a16b56"
+      ]
+    },
+    "sha256": "23710606b68c5367ef28d2efa55d8efc4a7d1df8ac1f232e4327977cd1a16b56"
+  },
+  "ixeris": {
+    "aliases": {
+      "Ixeris-4.6.11-1.20.1-forge.jar": [
+        "ea9a3c718bdf7981c37c702a2e861e689c05be10f1d9934237d9661fda501b05"
+      ]
+    },
+    "sha256": "ea9a3c718bdf7981c37c702a2e861e689c05be10f1d9934237d9661fda501b05"
+  },
+  "jei": {
+    "aliases": {
+      "jei-1.20.1-forge-15.56.0.205.jar": [
+        "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c"
+      ]
+    },
+    "sha256": "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c"
+  },
+  "jeresources": {
+    "aliases": {
+      "JustEnoughResources-1.20.1-1.4.0.247.jar": [
+        "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e"
+      ]
+    },
+    "sha256": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e"
+  },
+  "justenoughprofessions": {
+    "aliases": {
+      "JustEnoughProfessions-forge-1.20.1-3.0.1.jar": [
+        "13e2012375d16663192cf67f5e4139335e5dcbeaf2adf7e8a4816b013802f96a"
+      ]
+    },
+    "sha256": "13e2012375d16663192cf67f5e4139335e5dcbeaf2adf7e8a4816b013802f96a"
+  },
+  "justhammers": {
+    "aliases": {},
+    "sha256": "2e83270c28d3550ee29ccd638c33da248adb3baf5da6ffdaa3c829706da87d65"
+  },
+  "konkrete": {
+    "aliases": {
+      "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar": [
+        "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b"
+      ]
+    },
+    "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b"
+  },
+  "legendarytooltips": {
+    "aliases": {
+      "LegendaryTooltips-1.20.1-forge-1.4.5.jar": [
+        "15521ab414b92f60e75bdd49724eb65bb6aa8b3d6f72c157cc261011d58d625e"
+      ]
+    },
+    "sha256": "15521ab414b92f60e75bdd49724eb65bb6aa8b3d6f72c157cc261011d58d625e"
+  },
+  "lithostitched": {
+    "aliases": {
+      "lithostitched-forge-1.20.1-1.4.12.jar": [
+        "9a35a29c05b4318f90ee71b084c8c3a55c9a755b8643262c54288257f7b62adc"
+      ]
+    },
+    "sha256": "9a35a29c05b4318f90ee71b084c8c3a55c9a755b8643262c54288257f7b62adc"
+  },
+  "lootr": {
+    "aliases": {
+      "lootr-forge-1.20-0.7.35.94.jar": [
+        "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51"
+      ]
+    },
+    "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51"
+  },
+  "lostcities": {
+    "aliases": {
+      "lostcities-1.20-7.5.9.jar": [
+        "5b7fadbc22feed3ab943b84c3ff98aebd1362d413d9af1dd3aed97de1fab36c2"
+      ]
+    },
+    "sha256": "5b7fadbc22feed3ab943b84c3ff98aebd1362d413d9af1dd3aed97de1fab36c2"
+  },
+  "lostcities_autogen": {
+    "aliases": {
+      "lostcities-autogen-1.0.0-1.20.1.jar": [
+        "7db395c5946f9e38f9a70aafc6fe35a2cb9020a79dfa91173d5f0938c1e38a1f"
+      ]
+    },
+    "sha256": "7db395c5946f9e38f9a70aafc6fe35a2cb9020a79dfa91173d5f0938c1e38a1f"
+  },
+  "melody": {
+    "aliases": {
+      "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar": [
+        "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8"
+      ]
+    },
+    "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8"
+  },
+  "memoryleakfix": {
+    "aliases": {},
+    "sha256": "925c3db4e1d085a43c4d2beaa4eec18367c22abc90c2ce8594b8a129fd3f28dd"
+  },
+  "metrocraft": {
+    "aliases": {
+      "metrocraft-1.0-SNAPSHOT.jar": [
+        "65822d9140eeebfc30bb1a7b81e197e6253faa7b3df06cccec589dff85e94e5a"
+      ]
+    },
+    "sha256": "65822d9140eeebfc30bb1a7b81e197e6253faa7b3df06cccec589dff85e94e5a"
+  },
+  "modernfix": {
+    "aliases": {
+      "modernfix-forge-5.28.9-mc1.20.1.jar": [
+        "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a"
+      ]
+    },
+    "sha256": "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a"
+  },
+  "mousetweaks": {
+    "aliases": {
+      "MouseTweaks-forge-mc1.20.1-2.25.1.jar": [
+        "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
+      ]
+    },
+    "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
+  },
+  "numismatics": {
+    "aliases": {},
+    "sha256": "f37d91367b2adecdae67cc27b15fa902584d1241607990809d6388d3c59014fd"
+  },
+  "octolib": {
+    "aliases": {
+      "OctoLib-FORGE-0.5.0.2-1.20.1.jar": [
+        "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259"
+      ]
+    },
+    "sha256": "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259"
+  },
+  "opticores": {
+    "aliases": {},
+    "sha256": "7a26c484c459a46211f8991610dff03235d7c6cfcce491f468ab5311450e611f"
+  },
+  "overworld_netherite_ore": {
+    "aliases": {},
+    "sha256": "153d2caffbb6908bfd27f9046ac76a96466aa3724fed12fa390bc708ef97444c"
+  },
+  "particle_core": {
+    "aliases": {},
+    "sha256": "bd4023e4618333f3e6020a7d6f4db3ae7e8fe41b39a43f47e6a1da4fbd80bc1b"
+  },
+  "patchouli": {
+    "aliases": {
+      "Patchouli-1.20.1-85-FORGE.jar": [
+        "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+      ]
+    },
+    "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+  },
+  "placebo": {
+    "aliases": {
+      "Placebo-1.20.1-8.6.3.jar": [
+        "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+      ]
+    },
+    "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+  },
+  "playeranimator": {
+    "aliases": {},
+    "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691"
+  },
+  "playerrevive": {
+    "aliases": {
+      "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar": [
+        "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb"
+      ]
+    },
+    "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb"
+  },
+  "primalwinter": {
+    "aliases": {
+      "primalwinter-forge-1.20-5.0.0.jar": [
+        "dd98964f68320d42a20fbbffc091ce095cb6de4f9ce0e9d6dd56f8c2671a9fdd"
+      ]
+    },
+    "sha256": "dd98964f68320d42a20fbbffc091ce095cb6de4f9ce0e9d6dd56f8c2671a9fdd"
+  },
+  "prism": {
+    "aliases": {
+      "Prism-1.20.1-forge-1.0.5.jar": [
+        "b1a576f920faeb2175f693e3ee7ba9e5ff0bcf0e404da29f1824ea3c66efd240"
+      ]
+    },
+    "sha256": "b1a576f920faeb2175f693e3ee7ba9e5ff0bcf0e404da29f1824ea3c66efd240"
+  },
+  "quark": {
+    "aliases": {
+      "Quark-4.0-462.jar": [
+        "c90b96f049d92825c4a103721988c80d72e5ad380d17be46a0f53e114874c478"
+      ]
+    },
+    "sha256": "c90b96f049d92825c4a103721988c80d72e5ad380d17be46a0f53e114874c478"
+  },
+  "quick_pack": {
+    "aliases": {
+      "quick-pack-forge-1.5.2-1.20.1-all-srg.jar": [
+        "229532253ad4961bde1ce83648c7f0bde80e4fb99401e58000c439ad75fc3ac1"
+      ]
+    },
+    "sha256": "229532253ad4961bde1ce83648c7f0bde80e4fb99401e58000c439ad75fc3ac1"
+  },
+  "radiantgear": {
+    "aliases": {},
+    "sha256": "2a6c7e0825c69bd38dc1bb1ce8a8d6b097cac835e16e46afaa0f207fb819bb96"
+  },
+  "rarcompat": {
+    "aliases": {
+      "rarcompat-1.20.1-0.5.jar": [
+        "2de2a9cfd21edf676072ca7432ff9acdd28f8e077fcac90a46d3dea8f82bf9f1"
+      ]
+    },
+    "sha256": "2de2a9cfd21edf676072ca7432ff9acdd28f8e077fcac90a46d3dea8f82bf9f1"
+  },
+  "redirected": {
+    "aliases": {
+      "redirected-forge-1.0.0-1.20.1.jar": [
+        "f8968454baec53f196404fc8b01b79bd9749da35c031575babe091f2a7241e88"
+      ]
+    },
+    "sha256": "f8968454baec53f196404fc8b01b79bd9749da35c031575babe091f2a7241e88"
+  },
+  "reflex": {
+    "aliases": {},
+    "sha256": "a11bde4aae4ff7b37d17061448d7dbdf932ce207c2d6570bac0fda99d9a44b45"
+  },
+  "relics": {
+    "aliases": {
+      "relics-1.20.1-0.8.0.13.jar": [
+        "2731d3b81533564c5d206faf94e4e8afaf928d97b47b720e5d6aaa017333096f"
+      ]
+    },
+    "sha256": "2731d3b81533564c5d206faf94e4e8afaf928d97b47b720e5d6aaa017333096f"
+  },
+  "ritchiesprojectilelib": {
+    "aliases": {
+      "ritchiesprojectilelib-2.1.1-mc.1.20.1-forge.jar": [
+        "5531ec454792f98993fa29d55f8810444ba3e9ef8f04331c5811b84ec8d0c3dc"
+      ]
+    },
+    "sha256": "5531ec454792f98993fa29d55f8810444ba3e9ef8f04331c5811b84ec8d0c3dc"
+  },
+  "rrls": {
+    "aliases": {},
+    "sha256": "2269a36dee5124e89fa5ee7c64b2c3f6dee078b9ab193dc5279f953d82bad1f9"
+  },
+  "saturn": {
+    "aliases": {
+      "saturn-mc1.20.1-0.1.3.jar": [
+        "7e6dcc7c2b0db19ec2f965fac91a49e13dcc611f2d86f6bb56d7d68da901aaf8"
+      ]
+    },
+    "sha256": "7e6dcc7c2b0db19ec2f965fac91a49e13dcc611f2d86f6bb56d7d68da901aaf8"
+  },
+  "scguns": {
+    "aliases": {
+      "ScorchedGuns-0.5.5-1.20.1.jar": [
+        "f339dd8444eaf4623449cd11db092beb1f02f14f5d03045a0394070b0ea50170"
+      ]
+    },
+    "sha256": "f339dd8444eaf4623449cd11db092beb1f02f14f5d03045a0394070b0ea50170"
+  },
+  "searchables": {
+    "aliases": {
+      "Searchables-forge-1.20.1-1.0.3.jar": [
+        "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576"
+      ]
+    },
+    "sha256": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576"
+  },
+  "securitycraft": {
+    "aliases": {},
+    "sha256": "f7c637b291cccd2c4a4f94048a6d08a48065c0618fec03043d6f9e15af27948a"
+  },
+  "servercore": {
+    "aliases": {},
+    "sha256": "d9ad4f456b6c36bac17a71cd12935fdccae69ca1e1fcd33857210758cb58e586"
+  },
+  "shieldexp": {
+    "aliases": {
+      "shieldexp-forge-1.20.1-1.3.7.jar": [
+        "200d52e20c0eaf059d6975df6d428760755d883709e7c5896ce2ce00807db40d"
+      ]
+    },
+    "sha256": "200d52e20c0eaf059d6975df6d428760755d883709e7c5896ce2ce00807db40d"
+  },
+  "smoothboot": {
+    "aliases": {},
+    "sha256": "5a0d2682493ffa7b140a7b81f0d1e70c7536c97969397cf9e718e31391b5b9d5"
+  },
+  "smoothchunk": {
+    "aliases": {
+      "smoothchunk-1.20.1-4.4.jar": [
+        "3230102253dac2d3d433c438071b0a55fd61e00e326e3dbf7f5bb49c88b2b111"
+      ]
+    },
+    "sha256": "3230102253dac2d3d433c438071b0a55fd61e00e326e3dbf7f5bb49c88b2b111"
+  },
+  "sodiumdynamiclights": {
+    "aliases": {
+      "sodiumdynamiclights-forge-1.0.10-1.20.1.jar": [
+        "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4"
+      ]
+    },
+    "sha256": "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4"
+  },
+  "sodiumextras": {
+    "aliases": {
+      "sodiumextras-forge-1.0.7-1.20.1.jar": [
+        "ce9a13c5f07e350f9c0b86af9e096aedb91cbc72996e59646da61ec724f1e4df"
+      ]
+    },
+    "sha256": "ce9a13c5f07e350f9c0b86af9e096aedb91cbc72996e59646da61ec724f1e4df"
+  },
+  "sodiumoptionsapi": {
+    "aliases": {
+      "sodiumoptionsapi-forge-1.0.10-1.20.1.jar": [
+        "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415"
+      ]
+    },
+    "sha256": "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415"
+  },
+  "sophisticatedbackpacks": {
+    "aliases": {
+      "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar": [
+        "b20930c71bc7f78df68289d8fa44299114687ae2b060a90e36d8f2a9494d742b"
+      ]
+    },
+    "sha256": "b20930c71bc7f78df68289d8fa44299114687ae2b060a90e36d8f2a9494d742b"
+  },
+  "sophisticatedcore": {
+    "aliases": {
+      "sophisticatedcore-1.20.1-1.5.42.2509.jar": [
+        "e68b948fe5174aa1e149441e6efdb1e593cd6b6a6774049d611a7eecca1c0668"
+      ]
+    },
+    "sha256": "e68b948fe5174aa1e149441e6efdb1e593cd6b6a6774049d611a7eecca1c0668"
+  },
+  "sophisticatedinventoryinteractions": {
+    "aliases": {
+      "sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar": [
+        "f3c959f1e503775bab8d3ff2d61e055e5b9fb42a3e910a1ba9165dde5c988953"
+      ]
+    },
+    "sha256": "f3c959f1e503775bab8d3ff2d61e055e5b9fb42a3e910a1ba9165dde5c988953"
+  },
+  "sophisticatedstorage": {
+    "aliases": {
+      "sophisticatedstorage-1.20.1-1.5.25.2254.jar": [
+        "61e0b44a9c243093577574efefc591d39bb0a43ec22f6d6af9cefd72f532a4ca"
+      ]
+    },
+    "sha256": "61e0b44a9c243093577574efefc591d39bb0a43ec22f6d6af9cefd72f532a4ca"
+  },
+  "sound_physics_remastered": {
+    "aliases": {
+      "sound-physics-remastered-forge-1.20.1-1.5.1.jar": [
+        "591fa317c4e462039dae01967bf370acb284d5118cf5839a33f1d01b6c0def3c"
+      ]
+    },
+    "sha256": "591fa317c4e462039dae01967bf370acb284d5118cf5839a33f1d01b6c0def3c"
+  },
+  "spartanfire": {
+    "aliases": {
+      "spartanfire-1.20.1-2.1.0.jar": [
+        "be4413b59cd2619fee2529164b68936c86ac010de43665afdb8fffb43c51fc66"
+      ]
+    },
+    "sha256": "be4413b59cd2619fee2529164b68936c86ac010de43665afdb8fffb43c51fc66"
+  },
+  "spartantoolkit": {
+    "aliases": {
+      "spartantoolkit-1.20.1-1.6.1.jar": [
+        "e33951b88742d7547c898e1594511bc22329b5638469120ce04e96f806613ca7"
+      ]
+    },
+    "sha256": "e33951b88742d7547c898e1594511bc22329b5638469120ce04e96f806613ca7"
+  },
+  "spartanweaponry": {
+    "aliases": {
+      "SpartanWeaponry-1.20.1-forge-3.2.1-all.jar": [
+        "2736ac2dd52a7b3a188df454e61a4154cd36e273fa770f3ab89dcf6e732e88ad"
+      ]
+    },
+    "sha256": "2736ac2dd52a7b3a188df454e61a4154cd36e273fa770f3ab89dcf6e732e88ad"
+  },
+  "starterkit": {
+    "aliases": {
+      "starterkit-1.20.1-9.0.jar": [
+        "ebdc1bcac2cfb4d9e1f8ac9ea0511271ad583e2f20a1a827356564dead4d021a"
+      ]
+    },
+    "sha256": "ebdc1bcac2cfb4d9e1f8ac9ea0511271ad583e2f20a1a827356564dead4d021a"
+  },
+  "supermartijn642configlib": {
+    "aliases": {
+      "supermartijn642configlib-1.1.8-forge-mc1.20.jar": [
+        "bea425ef7e9cd27a7fc0f4b89e00cbd0a1ee050f071ecaa9f28f7238f400f0a3"
+      ]
+    },
+    "sha256": "bea425ef7e9cd27a7fc0f4b89e00cbd0a1ee050f071ecaa9f28f7238f400f0a3"
+  },
+  "thedarkcolour_kotlinforforge": {
+    "aliases": {
+      "kotlinforforge-4.13.0-all.jar": [
+        "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e"
+      ]
+    },
+    "sha256": "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e"
+  },
+  "threatengl": {
+    "aliases": {
+      "threatengl-forge-2.0.4-release.10.jar": [
+        "04ac04556e2bbff72e05ebaa5155b06656caac9b549508ca43bb95b007affd0e"
+      ]
+    },
+    "sha256": "04ac04556e2bbff72e05ebaa5155b06656caac9b549508ca43bb95b007affd0e"
+  },
+  "txnilib": {
+    "aliases": {
+      "txnilib-forge-1.0.24-1.20.1.jar": [
+        "71ca69345ef763903213e0b0db3c9c07d2a090ad311d1de66c31798a813a9d0e"
+      ]
+    },
+    "sha256": "71ca69345ef763903213e0b0db3c9c07d2a090ad311d1de66c31798a813a9d0e"
+  },
+  "underground_village": {
+    "aliases": {
+      "underground_village-1.5.7.jar": [
+        "beb7cc4bd4e9ba55b3ffd2e925bc6e7c396949b7493a4050f6ac395972129956"
+      ]
+    },
+    "sha256": "beb7cc4bd4e9ba55b3ffd2e925bc6e7c396949b7493a4050f6ac395972129956"
+  },
+  "voicechat": {
+    "aliases": {
+      "voicechat-forge-1.20.1-2.6.22.jar": [
+        "f171e99fa99f007ef013af5306f6c490fe79a11be7e1b18940147d75ced045b9"
+      ]
+    },
+    "sha256": "f171e99fa99f007ef013af5306f6c490fe79a11be7e1b18940147d75ced045b9"
+  },
+  "xaerominimap": {
+    "aliases": {
+      "xaerominimap-forge-1.20.1-26.6.0.jar": [
+        "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd"
+      ]
+    },
+    "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd"
+  },
+  "xaeroworldmap": {
+    "aliases": {
+      "xaeroworldmap-forge-1.20.1-1.47.0.jar": [
+        "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b"
+      ]
+    },
+    "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b"
+  },
+  "zeta": {
+    "aliases": {
+      "Zeta-1.0-31.jar": [
+        "cd1786902a79434f8fd762d741019d9c8a79725fef7e30a89c153c934e1e6a9e"
+      ]
+    },
+    "sha256": "cd1786902a79434f8fd762d741019d9c8a79725fef7e30a89c153c934e1e6a9e"
+  },
+  "zfastnoise": {
+    "aliases": {},
+    "sha256": "314839dca62dd9202f1d94c7563222fb2f7e69495c5c5b85e1b12448d290e5e8"
+  }
+}
