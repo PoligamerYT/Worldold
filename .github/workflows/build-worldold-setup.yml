@@ -11,6 +11,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: worldold-setup-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     strategy:
@@ -51,3 +55,36 @@ jobs:
           path: ${{ matrix.output }}
           if-no-files-found: error
           compression-level: 0
+
+  publish:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: wordold-updater
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: Worldold-Setup-*
+          path: build-downloads
+          merge-multiple: true
+      - name: Publish the three Setup downloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p wordold-updater
+          for file in 'Worldold Updater Setup.exe' 'Worldold-Updater-Setup-macOS-arm64.zip' 'Worldold-Updater-Setup-macOS-x86_64.zip'; do
+            test -s "build-downloads/$file"
+            cp "build-downloads/$file" "wordold-updater/$file"
+            git add -- "wordold-updater/$file"
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish Windows and macOS Setup builds'
+          git push origin HEAD:main
