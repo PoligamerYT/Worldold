@@ -341,6 +341,16 @@
     "filename": "cc-tweaked-1.20.1-forge-1.122.0.jar",
     "sha256": "4a559841ed40c832979c1799e98a3466a62192d7ac6321faac6c27c09907168f"
   },
+  "connectormod": {
+    "aliases": {
+      "Connector-1.0.0-beta.49+1.20.1.jar": [
+        "caf19c97c0fce9158e03e354d4ebf556e8f1745c868da5dc4f6b7498727ab29f"
+      ]
+    },
+    "artifact": "caf19c97c0fce9158e03e354d4ebf556e8f1745c868da5dc4f6b7498727ab29f/Connector-1.0.0-beta.49+1.20.1.jar",
+    "filename": "Connector-1.0.0-beta.49+1.20.1.jar",
+    "sha256": "caf19c97c0fce9158e03e354d4ebf556e8f1745c868da5dc4f6b7498727ab29f"
+  },
   "controlling": {
     "aliases": {
       "Controlling-forge-1.20.1-12.0.2.jar": [
@@ -728,6 +738,16 @@
     "artifact": "0d9a7705f39a9eac19c33e0fbe5422280048991a341dc0d9471bff32111c502c/ExplorersCompass-1.20.1-1.4.0-forge.jar",
     "filename": "ExplorersCompass-1.20.1-1.4.0-forge.jar",
     "sha256": "0d9a7705f39a9eac19c33e0fbe5422280048991a341dc0d9471bff32111c502c"
+  },
+  "fabric_api": {
+    "aliases": {
+      "fabric-api-0.92.6+1.11.15+1.20.1.jar": [
+        "ffb61c81b9025297048fd647902f4c67c016073c0e94da100125e9aa1168c194"
+      ]
+    },
+    "artifact": "ffb61c81b9025297048fd647902f4c67c016073c0e94da100125e9aa1168c194/fabric-api-0.92.6+1.11.15+1.20.1.jar",
+    "filename": "fabric-api-0.92.6+1.11.15+1.20.1.jar",
+    "sha256": "ffb61c81b9025297048fd647902f4c67c016073c0e94da100125e9aa1168c194"
   },
   "fancy_entity_renderer": {
     "aliases": {
@@ -1359,6 +1379,16 @@
     "artifact": "f37d91367b2adecdae67cc27b15fa902584d1241607990809d6388d3c59014fd/CreateNumismatics-1.1.0+forge-mc1.20.1.jar",
     "filename": "CreateNumismatics-1.1.0+forge-mc1.20.1.jar",
     "sha256": "f37d91367b2adecdae67cc27b15fa902584d1241607990809d6388d3c59014fd"
+  },
+  "nvidium": {
+    "aliases": {
+      "nvidium-0.2.6-beta.jar": [
+        "a33b0046144a7d5e96d213759e6fe526d9f9e9c0e1a4ec27083a7ef3cce95933"
+      ]
+    },
+    "artifact": "a33b0046144a7d5e96d213759e6fe526d9f9e9c0e1a4ec27083a7ef3cce95933/nvidium-0.2.6-beta.jar",
+    "filename": "nvidium-0.2.6-beta.jar",
+    "sha256": "a33b0046144a7d5e96d213759e6fe526d9f9e9c0e1a4ec27083a7ef3cce95933"
   },
   "octolib": {
     "aliases": {
