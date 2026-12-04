@@ -591,12 +591,13 @@
   "darkermagic": {
     "aliases": {
       "darkermagic-1.4.0-1.20.1.jar": [
-        "86d7625ba859b7aaad3f72e4e2d7457dbf90850000996c70724535bfbd8d0665"
+        "86d7625ba859b7aaad3f72e4e2d7457dbf90850000996c70724535bfbd8d0665",
+        "9977a121f48de29fc9af6d11a81387d5f4f46ced9303fc28886b11497069dc6e"
       ]
     },
-    "artifact": "86d7625ba859b7aaad3f72e4e2d7457dbf90850000996c70724535bfbd8d0665/darkermagic-1.4.0-1.20.1.jar",
+    "artifact": "9977a121f48de29fc9af6d11a81387d5f4f46ced9303fc28886b11497069dc6e/darkermagic-1.4.0-1.20.1.jar",
     "filename": "darkermagic-1.4.0-1.20.1.jar",
-    "sha256": "86d7625ba859b7aaad3f72e4e2d7457dbf90850000996c70724535bfbd8d0665"
+    "sha256": "9977a121f48de29fc9af6d11a81387d5f4f46ced9303fc28886b11497069dc6e"
   },
   "dataanchor": {
     "aliases": {
