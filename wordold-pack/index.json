@@ -1513,19 +1513,6 @@
     "filename": "ritchiesprojectilelib-2.1.1-mc.1.20.1-forge.jar",
     "sha256": "5531ec454792f98993fa29d55f8810444ba3e9ef8f04331c5811b84ec8d0c3dc"
   },
-  "rrls": {
-    "aliases": {
-      "rrls-4.0.6.1+mc1.20.1-forge.jar": [
-        "2269a36dee5124e89fa5ee7c64b2c3f6dee078b9ab193dc5279f953d82bad1f9"
-      ],
-      "wordold-rrls.jar": [
-        "2269a36dee5124e89fa5ee7c64b2c3f6dee078b9ab193dc5279f953d82bad1f9"
-      ]
-    },
-    "artifact": "2269a36dee5124e89fa5ee7c64b2c3f6dee078b9ab193dc5279f953d82bad1f9/rrls-4.0.6.1+mc1.20.1-forge.jar",
-    "filename": "rrls-4.0.6.1+mc1.20.1-forge.jar",
-    "sha256": "2269a36dee5124e89fa5ee7c64b2c3f6dee078b9ab193dc5279f953d82bad1f9"
-  },
   "saturn": {
     "aliases": {
       "saturn-mc1.20.1-0.1.3.jar": [
