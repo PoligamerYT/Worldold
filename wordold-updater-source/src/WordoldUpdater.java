@@ -22,6 +22,7 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.Properties;
 import java.util.TreeSet;
+import java.util.concurrent.TimeUnit;
 import java.util.jar.JarFile;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -42,6 +43,7 @@ public final class WordoldUpdater {
         try {
             Path path = Paths.get(configPath).toAbsolutePath();
             Properties config = readConfig(path);
+            System.err.println("[Wordold Updater] Checking for updates before Forge starts.");
             if (checkUpdaterRelease() || !update(path, config)) {
                 System.exit(0);
             }
@@ -226,10 +228,59 @@ public final class WordoldUpdater {
         for (Path removed : removals.keySet()) {
             description.append("Remove: ").append(removed.getFileName()).append((char) 10);
         }
+        if (System.getProperty("os.name", "").startsWith("Mac")) {
+            return reviewInSeparateJvm(description.toString());
+        }
+        return showReview(description.toString());
+    }
+
+    private static boolean reviewInSeparateJvm(String description) throws Exception {
+        Path java = Paths.get(System.getProperty("java.home"), "bin", "java");
+        Path jar = Paths.get(WordoldUpdater.class.getProtectionDomain().getCodeSource().getLocation().toURI());
+        Path changes = Files.createTempFile("worldold-review-", ".txt");
+        try {
+            Files.write(changes, description.getBytes(StandardCharsets.UTF_8));
+            // Minecraft starts on the first macOS thread. Swing needs that thread in its own JVM.
+            Process review = new ProcessBuilder(java.toString(), "-cp", jar.toString(),
+                    WordoldUpdater.class.getName(), "--review", changes.toString()).inheritIO().start();
+            try {
+                if (!review.waitFor(5, TimeUnit.MINUTES)) {
+                    throw new IOException("The update review did not finish in time.");
+                }
+                int result = review.exitValue();
+                if (result == 0 || result == 2) {
+                    return result == 0;
+                }
+                throw new IOException("Could not open the update review (exit " + result + ").");
+            } finally {
+                if (review.isAlive()) {
+                    review.destroyForcibly();
+                }
+            }
+        } finally {
+            Files.deleteIfExists(changes);
+        }
+    }
+
+    public static void main(String[] args) {
+        if (args.length != 2 || !"--review".equals(args[0])) {
+            System.exit(1);
+            return;
+        }
+        try {
+            String description = new String(Files.readAllBytes(Paths.get(args[1])), StandardCharsets.UTF_8);
+            System.exit(showReview(description) ? 0 : 2);
+        } catch (Exception error) {
+            System.err.println("[Wordold Updater] Update review failed: " + error);
+            System.exit(1);
+        }
+    }
+
+    private static boolean showReview(String description) throws Exception {
         Object[] buttons = {"Apply", "Close Game"};
         boolean[] applied = {false};
         SwingUtilities.invokeAndWait(() -> {
-            JTextArea list = new JTextArea(description.toString(), 14, 52);
+            JTextArea list = new JTextArea(description, 14, 52);
             list.setEditable(false);
             list.setCaretPosition(0);
             JOptionPane pane = new JOptionPane(
