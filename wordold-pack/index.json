@@ -1677,13 +1677,16 @@
       "simple_radio_station-forge-1.20.1-1.5.10-dev.jar": [
         "7d58f323b3cc4a78f871979e219da945090944cec148da6e76a5e16dcc5c2ed7"
       ],
+      "simple_radio_station-forge-1.20.1-1.5.13-dev.jar": [
+        "f0510522f9def7855c13912b8624279d0b2e53f1918a02be938465b18fbfbb5a"
+      ],
       "simple_radio_station-forge-1.20.1-1.5.9-dev.jar": [
         "50028c8bbe277aea924a04a8de5440800a366cd06a9bfd7c64a6461a9d85a95c"
       ]
     },
-    "artifact": "7d58f323b3cc4a78f871979e219da945090944cec148da6e76a5e16dcc5c2ed7/simple_radio_station-forge-1.20.1-1.5.10-dev.jar",
-    "filename": "simple_radio_station-forge-1.20.1-1.5.10-dev.jar",
-    "sha256": "7d58f323b3cc4a78f871979e219da945090944cec148da6e76a5e16dcc5c2ed7"
+    "artifact": "f0510522f9def7855c13912b8624279d0b2e53f1918a02be938465b18fbfbb5a/simple_radio_station-forge-1.20.1-1.5.13-dev.jar",
+    "filename": "simple_radio_station-forge-1.20.1-1.5.13-dev.jar",
+    "sha256": "f0510522f9def7855c13912b8624279d0b2e53f1918a02be938465b18fbfbb5a"
   },
   "smoothboot": {
     "aliases": {
