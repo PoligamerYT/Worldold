@@ -142,6 +142,16 @@
     "filename": "big_lost_city-1.0.1-forge-1.20.1.jar",
     "sha256": "adb106da24d02280218e3ae0839f10545996479b29c3aec40c8eaaf03e1235f2"
   },
+  "bookshelf": {
+    "aliases": {
+      "Bookshelf-Forge-1.20.1-20.2.15.jar": [
+        "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67"
+      ]
+    },
+    "artifact": "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67/Bookshelf-Forge-1.20.1-20.2.15.jar",
+    "filename": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+    "sha256": "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67"
+  },
   "born_in_chaos_v1": {
     "aliases": {
       "born_in_chaos_[Forge]1.20.1_1.7.5.jar": [
@@ -167,6 +177,26 @@
     "artifact": "9645c5ea69db31f266894044c1a18955a4fd11ab8c1ca40026e33f25024648a0/boss_checklist-forge-5.2.0.jar",
     "filename": "boss_checklist-forge-5.2.0.jar",
     "sha256": "9645c5ea69db31f266894044c1a18955a4fd11ab8c1ca40026e33f25024648a0"
+  },
+  "botanypots": {
+    "aliases": {
+      "BotanyPots-Forge-1.20.1-13.0.43.jar": [
+        "55c0a1457d4ca107d5b1b005310df32672dad59b2ce0c4ca150c525848eed474"
+      ]
+    },
+    "artifact": "55c0a1457d4ca107d5b1b005310df32672dad59b2ce0c4ca150c525848eed474/BotanyPots-Forge-1.20.1-13.0.43.jar",
+    "filename": "BotanyPots-Forge-1.20.1-13.0.43.jar",
+    "sha256": "55c0a1457d4ca107d5b1b005310df32672dad59b2ce0c4ca150c525848eed474"
+  },
+  "botanytrees": {
+    "aliases": {
+      "BotanyTrees-Forge-1.20.1-9.0.20.jar": [
+        "21d09b967c0555e910b5e1fa52fb96ec95053e396871a005bdf3115def2b6032"
+      ]
+    },
+    "artifact": "21d09b967c0555e910b5e1fa52fb96ec95053e396871a005bdf3115def2b6032/BotanyTrees-Forge-1.20.1-9.0.20.jar",
+    "filename": "BotanyTrees-Forge-1.20.1-9.0.20.jar",
+    "sha256": "21d09b967c0555e910b5e1fa52fb96ec95053e396871a005bdf3115def2b6032"
   },
   "bunker_down": {
     "aliases": {
@@ -402,6 +432,16 @@
     "filename": "create-1.20.1-6.0.8.jar",
     "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
   },
+  "create_automated_blase_cakes": {
+    "aliases": {
+      "create_automated_blase_cakes-1.8.0-forge-1.20.1.jar": [
+        "d95f985ff7698fb8530f10703e267f27c76507f9e450e079f9964a2c550c1c05"
+      ]
+    },
+    "artifact": "d95f985ff7698fb8530f10703e267f27c76507f9e450e079f9964a2c550c1c05/create_automated_blase_cakes-1.8.0-forge-1.20.1.jar",
+    "filename": "create_automated_blase_cakes-1.8.0-forge-1.20.1.jar",
+    "sha256": "d95f985ff7698fb8530f10703e267f27c76507f9e450e079f9964a2c550c1c05"
+  },
   "create_cities_subways": {
     "aliases": {
       "create-lost-cities-subways-1.20.1-1.1.1.jar": [
@@ -547,6 +587,16 @@
     "artifact": "41231ccafb467b76fcf1ddd163925e66366844b190d72d4d36c7133903a25f92/curiouslanterns-1.20.1-1.3.7.jar",
     "filename": "curiouslanterns-1.20.1-1.3.7.jar",
     "sha256": "41231ccafb467b76fcf1ddd163925e66366844b190d72d4d36c7133903a25f92"
+  },
+  "darkermagic": {
+    "aliases": {
+      "darkermagic-1.4.0-1.20.1.jar": [
+        "86d7625ba859b7aaad3f72e4e2d7457dbf90850000996c70724535bfbd8d0665"
+      ]
+    },
+    "artifact": "86d7625ba859b7aaad3f72e4e2d7457dbf90850000996c70724535bfbd8d0665/darkermagic-1.4.0-1.20.1.jar",
+    "filename": "darkermagic-1.4.0-1.20.1.jar",
+    "sha256": "86d7625ba859b7aaad3f72e4e2d7457dbf90850000996c70724535bfbd8d0665"
   },
   "dataanchor": {
     "aliases": {
@@ -807,6 +857,26 @@
     "artifact": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0/framework-forge-1.20.1-0.8.0.jar",
     "filename": "framework-forge-1.20.1-0.8.0.jar",
     "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0"
+  },
+  "ftblibrary": {
+    "aliases": {
+      "ftb-library-forge-2001.2.13.jar": [
+        "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
+      ]
+    },
+    "artifact": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7/ftb-library-forge-2001.2.13.jar",
+    "filename": "ftb-library-forge-2001.2.13.jar",
+    "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
+  },
+  "ftbteams": {
+    "aliases": {
+      "ftb-teams-forge-2001.3.2.jar": [
+        "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
+      ]
+    },
+    "artifact": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07/ftb-teams-forge-2001.3.2.jar",
+    "filename": "ftb-teams-forge-2001.3.2.jar",
+    "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
   },
   "fzzy_config": {
     "aliases": {
@@ -1070,6 +1140,16 @@
     "artifact": "ea9a3c718bdf7981c37c702a2e861e689c05be10f1d9934237d9661fda501b05/Ixeris-4.6.11-1.20.1-forge.jar",
     "filename": "Ixeris-4.6.11-1.20.1-forge.jar",
     "sha256": "ea9a3c718bdf7981c37c702a2e861e689c05be10f1d9934237d9661fda501b05"
+  },
+  "jade": {
+    "aliases": {
+      "Jade-1.20.1-Forge-11.13.3.jar": [
+        "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
+      ]
+    },
+    "artifact": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4/Jade-1.20.1-Forge-11.13.3.jar",
+    "filename": "Jade-1.20.1-Forge-11.13.3.jar",
+    "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
   },
   "jei": {
     "aliases": {
@@ -1593,13 +1673,16 @@
   },
   "simple_radio_station": {
     "aliases": {
+      "simple_radio_station-forge-1.20.1-1.5.10-dev.jar": [
+        "7d58f323b3cc4a78f871979e219da945090944cec148da6e76a5e16dcc5c2ed7"
+      ],
       "simple_radio_station-forge-1.20.1-1.5.9-dev.jar": [
         "50028c8bbe277aea924a04a8de5440800a366cd06a9bfd7c64a6461a9d85a95c"
       ]
     },
-    "artifact": "50028c8bbe277aea924a04a8de5440800a366cd06a9bfd7c64a6461a9d85a95c/simple_radio_station-forge-1.20.1-1.5.9-dev.jar",
-    "filename": "simple_radio_station-forge-1.20.1-1.5.9-dev.jar",
-    "sha256": "50028c8bbe277aea924a04a8de5440800a366cd06a9bfd7c64a6461a9d85a95c"
+    "artifact": "7d58f323b3cc4a78f871979e219da945090944cec148da6e76a5e16dcc5c2ed7/simple_radio_station-forge-1.20.1-1.5.10-dev.jar",
+    "filename": "simple_radio_station-forge-1.20.1-1.5.10-dev.jar",
+    "sha256": "7d58f323b3cc4a78f871979e219da945090944cec148da6e76a5e16dcc5c2ed7"
   },
   "smoothboot": {
     "aliases": {
@@ -1821,6 +1904,26 @@
     "artifact": "04ac04556e2bbff72e05ebaa5155b06656caac9b549508ca43bb95b007affd0e/threatengl-forge-2.0.4-release.10.jar",
     "filename": "threatengl-forge-2.0.4-release.10.jar",
     "sha256": "04ac04556e2bbff72e05ebaa5155b06656caac9b549508ca43bb95b007affd0e"
+  },
+  "toms_storage": {
+    "aliases": {
+      "toms_storage-1.20-1.7.1.jar": [
+        "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b"
+      ]
+    },
+    "artifact": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b/toms_storage-1.20-1.7.1.jar",
+    "filename": "toms_storage-1.20-1.7.1.jar",
+    "sha256": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b"
+  },
+  "tomsperformantstorage": {
+    "aliases": {
+      "Toms-Performant-Storage-forge-0.1.0+1.20.1.jar": [
+        "c02601250a14a143bf56bf7b73cfaa71314f5eda05d66300fa90a69927f294f1"
+      ]
+    },
+    "artifact": "c02601250a14a143bf56bf7b73cfaa71314f5eda05d66300fa90a69927f294f1/Toms-Performant-Storage-forge-0.1.0+1.20.1.jar",
+    "filename": "Toms-Performant-Storage-forge-0.1.0+1.20.1.jar",
+    "sha256": "c02601250a14a143bf56bf7b73cfaa71314f5eda05d66300fa90a69927f294f1"
   },
   "txnilib": {
     "aliases": {
