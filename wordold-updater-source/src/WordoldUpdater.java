@@ -136,8 +136,8 @@ public final class WordoldUpdater {
     }
 
     private static boolean update(Path configPath, Properties config) throws Exception {
-        Path mods = configPath.getParent().resolve(required(config, "gameDir"))
-                .normalize().resolve("mods");
+        Path game = configPath.getParent().resolve(required(config, "gameDir")).normalize();
+        Path mods = game.resolve("mods");
         Files.createDirectories(mods);
         Path lockPath = mods.resolve(".wordold-updater.lock");
         try (FileChannel channel = FileChannel.open(lockPath, StandardOpenOption.CREATE,
@@ -178,6 +178,23 @@ public final class WordoldUpdater {
                         System.err.println("[Wordold Updater] " + filename + ": " + ex);
                     }
                 }
+                for (String key : new TreeSet<>(release.stringPropertyNames())) {
+                    if (!key.startsWith("file.sha256.")) {
+                        continue;
+                    }
+                    String relative = key.substring("file.sha256.".length());
+                    try {
+                        Path target = configTarget(game, relative, false);
+                        String expected = validatedHash(required(release, key));
+                        boolean installed = Files.exists(target, LinkOption.NOFOLLOW_LINKS);
+                        if (!installed || Files.size(target) > MAX_BYTES || !expected.equals(hash(target))) {
+                            changes.add(new Change(target, new URL(required(release, "file.url." + relative)),
+                                    expected, installed, false, new LinkedHashMap<>(), relative));
+                        }
+                    } catch (Exception ex) {
+                        System.err.println("[Wordold Updater] " + relative + ": " + ex);
+                    }
+                }
                 Map<Path, String> removals = retiredMods(mods, release);
                 if (changes.isEmpty() && removals.isEmpty()) {
                     return true;
@@ -193,7 +210,7 @@ public final class WordoldUpdater {
                 for (Change change : changes) {
                     try {
                         if (!change.current) {
-                            installMod(change);
+                            installFile(game, change);
                         }
                         for (Map.Entry<Path, String> old : change.oldCopies.entrySet()) {
                             deleteIfUnchanged(old);
@@ -219,7 +236,7 @@ public final class WordoldUpdater {
         for (Change change : changes) {
             if (!change.current) {
                 description.append(change.installed || !change.oldCopies.isEmpty() ? "Update: " : "New: ")
-                        .append(change.target.getFileName()).append('\n');
+                        .append(change.configPath == null ? change.target.getFileName().toString() : change.configPath).append('\n');
             }
             for (Path old : change.oldCopies.keySet()) {
                 description.append("Remove old copy: ").append(old.getFileName()).append('\n');
@@ -305,15 +322,17 @@ public final class WordoldUpdater {
         final boolean installed;
         final boolean current;
         final Map<Path, String> oldCopies;
+        final String configPath;
 
         Change(Path target, URL source, String expected, boolean installed, boolean current,
-                Map<Path, String> oldCopies) {
+                Map<Path, String> oldCopies, String configPath) {
             this.target = target;
             this.source = source;
             this.expected = expected;
             this.installed = installed;
             this.current = current;
             this.oldCopies = oldCopies;
+            this.configPath = configPath;
         }
     }
 
@@ -490,10 +509,7 @@ public final class WordoldUpdater {
         if (!validModFilename(filename)) {
             throw new IOException("Expected a plain .jar filename");
         }
-        if (!expected.matches("[a-fA-F0-9]{64}")) {
-            throw new IOException("Expected a 64-digit SHA-256 hash");
-        }
-        expected = expected.toLowerCase(Locale.ROOT);
+        expected = validatedHash(expected);
         Path target = mods.resolve(filename);
         boolean installed = Files.exists(target, LinkOption.NOFOLLOW_LINKS);
         if (installed && !Files.isRegularFile(target, LinkOption.NOFOLLOW_LINKS)) {
@@ -501,21 +517,59 @@ public final class WordoldUpdater {
         }
         boolean current = installed && Files.size(target) <= MAX_BYTES && expected.equals(hash(target));
         Map<Path, String> oldCopies = knownCopies(mods, filename, release);
-        return new Change(target, new URL(source), expected, installed, current, oldCopies);
+        return new Change(target, new URL(source), expected, installed, current, oldCopies, null);
     }
 
-    private static void installMod(Change change) throws Exception {
-        Path target = change.target;
+    private static String validatedHash(String expected) throws IOException {
+        if (!expected.matches("[a-fA-F0-9]{64}")) {
+            throw new IOException("Expected a 64-digit SHA-256 hash");
+        }
+        return expected.toLowerCase(Locale.ROOT);
+    }
+
+    private static Path configTarget(Path game, String relative, boolean createParents) throws IOException {
+        String[] parts = relative.split("/", -1);
+        if (parts.length < 2 || !"config".equals(parts[0])) {
+            throw new IOException("Expected a file under config/");
+        }
+        for (String part : parts) {
+            if (part.isEmpty() || part.endsWith(".") || part.endsWith(" ")
+                    || part.chars().anyMatch(c -> c < 32 || "<>:\"\\|?*".indexOf(c) >= 0)) {
+                throw new IOException("Invalid config path");
+            }
+        }
+        Path target = game;
+        for (int index = 0; index < parts.length; index++) {
+            target = target.resolve(parts[index]);
+            boolean last = index == parts.length - 1;
+            if (Files.exists(target, LinkOption.NOFOLLOW_LINKS)) {
+                if (last ? !Files.isRegularFile(target, LinkOption.NOFOLLOW_LINKS)
+                        : !Files.isDirectory(target, LinkOption.NOFOLLOW_LINKS)) {
+                    throw new IOException("Config path contains a link or unexpected file type");
+                }
+            } else if (!last && createParents) {
+                Files.createDirectory(target);
+            }
+        }
+        return target;
+    }
+
+    private static void installFile(Path game, Change change) throws Exception {
+        Path target = change.configPath == null ? change.target : configTarget(game, change.configPath, true);
         Path staged = Files.createTempFile(target.getParent(), ".wordold-", ".part");
         try {
             download(change.source, staged, MAX_BYTES);
             if (!change.expected.equals(hash(staged))) {
                 throw new IOException("SHA-256 mismatch, leaving the installed file intact");
             }
-            try (JarFile jar = new JarFile(staged.toFile())) {
-                if (jar.size() == 0) {
-                    throw new IOException("Downloaded JAR is empty");
+            if (change.configPath == null) {
+                try (JarFile jar = new JarFile(staged.toFile())) {
+                    if (jar.size() == 0) {
+                        throw new IOException("Downloaded JAR is empty");
+                    }
                 }
+            } else {
+                configTarget(game, change.configPath, false);
             }
             Files.move(staged, target, StandardCopyOption.ATOMIC_MOVE,
                     StandardCopyOption.REPLACE_EXISTING);
