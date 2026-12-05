@@ -481,6 +481,16 @@
     "filename": "create_cold_sweat-1.1.2.jar",
     "sha256": "a6a799830c93713eb729b7e6c22bc15a9b69d792e8ae55b6dbd18e0c9f758240"
   },
+  "create_enchantment_industry": {
+    "aliases": {
+      "create_enchantment_industry-1.4.1-for-create-6.0.8.jar": [
+        "7f7889ba19518e16221b410ae4e1e9fba4c4ee1acaae85c5a3c4b866c97e6198"
+      ]
+    },
+    "artifact": "7f7889ba19518e16221b410ae4e1e9fba4c4ee1acaae85c5a3c4b866c97e6198/create_enchantment_industry-1.4.1-for-create-6.0.8.jar",
+    "filename": "create_enchantment_industry-1.4.1-for-create-6.0.8.jar",
+    "sha256": "7f7889ba19518e16221b410ae4e1e9fba4c4ee1acaae85c5a3c4b866c97e6198"
+  },
   "create_wizardry": {
     "aliases": {
       "create_wizardry-1.20.1-0.4.2.jar": [
@@ -930,13 +940,16 @@
       "gemrender-0.1.22.jar": [
         "48630d9760d5c026b054e3ed8572d9301945b26a08d241e4ba12dc97635de2fe"
       ],
+      "gemrender-0.1.25.jar": [
+        "0a6b52bd312a1937b2307d4ca19f52dc0e4652206de0b05e7b26bb0ebbd04af3"
+      ],
       "wordold-gemrender.jar": [
         "48630d9760d5c026b054e3ed8572d9301945b26a08d241e4ba12dc97635de2fe"
       ]
     },
-    "artifact": "48630d9760d5c026b054e3ed8572d9301945b26a08d241e4ba12dc97635de2fe/gemrender-0.1.22.jar",
-    "filename": "gemrender-0.1.22.jar",
-    "sha256": "48630d9760d5c026b054e3ed8572d9301945b26a08d241e4ba12dc97635de2fe"
+    "artifact": "0a6b52bd312a1937b2307d4ca19f52dc0e4652206de0b05e7b26bb0ebbd04af3/gemrender-0.1.25.jar",
+    "filename": "gemrender-0.1.25.jar",
+    "sha256": "0a6b52bd312a1937b2307d4ca19f52dc0e4652206de0b05e7b26bb0ebbd04af3"
   },
   "gnetum": {
     "aliases": {
@@ -990,18 +1003,41 @@
     "filename": "gpumemleakfix-1.20.1-1.8.jar",
     "sha256": "a7019442f1b07b1a4a875fe404d04d162905cc7fd42e0b3c843aefc7b39efc46"
   },
+  "gtbcs_spell_lib": {
+    "aliases": {
+      "gtbcs_spell_lib-3.1.2-1.20.1.jar": [
+        "7abfce5826f63316f37e6495bb180b940370a76a455dce290f9666b4f94add9e"
+      ]
+    },
+    "artifact": "7abfce5826f63316f37e6495bb180b940370a76a455dce290f9666b4f94add9e/gtbcs_spell_lib-3.1.2-1.20.1.jar",
+    "filename": "gtbcs_spell_lib-3.1.2-1.20.1.jar",
+    "sha256": "7abfce5826f63316f37e6495bb180b940370a76a455dce290f9666b4f94add9e"
+  },
   "guardvillagers": {
     "aliases": {
       "guardvillagers-1.20.1-1.6.19.jar": [
         "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3"
       ],
+      "guardvillagers-1.20.1-1.6.20.jar": [
+        "dc91cabda1c044a1479231bd181f55e00ad3eaaf9ae1e9dfdade17693792f787"
+      ],
       "wordold-guardvillagers.jar": [
         "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3"
       ]
     },
-    "artifact": "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3/guardvillagers-1.20.1-1.6.19.jar",
-    "filename": "guardvillagers-1.20.1-1.6.19.jar",
-    "sha256": "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3"
+    "artifact": "dc91cabda1c044a1479231bd181f55e00ad3eaaf9ae1e9dfdade17693792f787/guardvillagers-1.20.1-1.6.20.jar",
+    "filename": "guardvillagers-1.20.1-1.6.20.jar",
+    "sha256": "dc91cabda1c044a1479231bd181f55e00ad3eaaf9ae1e9dfdade17693792f787"
+  },
+  "hazennstuff": {
+    "aliases": {
+      "hazennstuff-watered-down-edition-1.1.2.jar": [
+        "cce49aa74707634ac78e955442eb6a75e2122338db7f7b91da0286f375014f90"
+      ]
+    },
+    "artifact": "cce49aa74707634ac78e955442eb6a75e2122338db7f7b91da0286f375014f90/hazennstuff-watered-down-edition-1.1.2.jar",
+    "filename": "hazennstuff-watered-down-edition-1.1.2.jar",
+    "sha256": "cce49aa74707634ac78e955442eb6a75e2122338db7f7b91da0286f375014f90"
   },
   "hbm": {
     "aliases": {
@@ -1197,6 +1233,16 @@
     "artifact": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e/JustEnoughResources-1.20.1-1.4.0.247.jar",
     "filename": "JustEnoughResources-1.20.1-1.4.0.247.jar",
     "sha256": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e"
+  },
+  "jukebox_360": {
+    "aliases": {
+      "Jukebox_360-forge-1.20.1-v1.1.1.jar": [
+        "707deb879f6e4071ebabe93fef7e2e03b84a84dc617a56c3ac59c7dce37f3044"
+      ]
+    },
+    "artifact": "707deb879f6e4071ebabe93fef7e2e03b84a84dc617a56c3ac59c7dce37f3044/Jukebox_360-forge-1.20.1-v1.1.1.jar",
+    "filename": "Jukebox_360-forge-1.20.1-v1.1.1.jar",
+    "sha256": "707deb879f6e4071ebabe93fef7e2e03b84a84dc617a56c3ac59c7dce37f3044"
   },
   "justenoughprofessions": {
     "aliases": {
@@ -1710,13 +1756,16 @@
       "simple_radio_station-forge-1.20.1-1.5.13-dev.jar": [
         "f0510522f9def7855c13912b8624279d0b2e53f1918a02be938465b18fbfbb5a"
       ],
+      "simple_radio_station-forge-1.20.1-1.5.14-dev.jar": [
+        "c5b492559058c2aa29948c6d2ca7c069258ee3e3075c63a2bf712e1a1c056532"
+      ],
       "simple_radio_station-forge-1.20.1-1.5.9-dev.jar": [
         "50028c8bbe277aea924a04a8de5440800a366cd06a9bfd7c64a6461a9d85a95c"
       ]
     },
-    "artifact": "f0510522f9def7855c13912b8624279d0b2e53f1918a02be938465b18fbfbb5a/simple_radio_station-forge-1.20.1-1.5.13-dev.jar",
-    "filename": "simple_radio_station-forge-1.20.1-1.5.13-dev.jar",
-    "sha256": "f0510522f9def7855c13912b8624279d0b2e53f1918a02be938465b18fbfbb5a"
+    "artifact": "c5b492559058c2aa29948c6d2ca7c069258ee3e3075c63a2bf712e1a1c056532/simple_radio_station-forge-1.20.1-1.5.14-dev.jar",
+    "filename": "simple_radio_station-forge-1.20.1-1.5.14-dev.jar",
+    "sha256": "c5b492559058c2aa29948c6d2ca7c069258ee3e3075c63a2bf712e1a1c056532"
   },
   "smoothboot": {
     "aliases": {
@@ -1941,13 +1990,16 @@
   },
   "toms_storage": {
     "aliases": {
+      "toms_storage-1.20-1.7.1-worldold.jar": [
+        "5687f589a41bad02c1980904e17d98e541e9a3e7559985df848d504e11ebf895"
+      ],
       "toms_storage-1.20-1.7.1.jar": [
         "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b"
       ]
     },
-    "artifact": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b/toms_storage-1.20-1.7.1.jar",
-    "filename": "toms_storage-1.20-1.7.1.jar",
-    "sha256": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b"
+    "artifact": "5687f589a41bad02c1980904e17d98e541e9a3e7559985df848d504e11ebf895/toms_storage-1.20-1.7.1-worldold.jar",
+    "filename": "toms_storage-1.20-1.7.1-worldold.jar",
+    "sha256": "5687f589a41bad02c1980904e17d98e541e9a3e7559985df848d504e11ebf895"
   },
   "tomsperformantstorage": {
     "aliases": {
