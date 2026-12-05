@@ -1991,15 +1991,16 @@
   "toms_storage": {
     "aliases": {
       "toms_storage-1.20-1.7.1-worldold.jar": [
-        "5687f589a41bad02c1980904e17d98e541e9a3e7559985df848d504e11ebf895"
+        "5687f589a41bad02c1980904e17d98e541e9a3e7559985df848d504e11ebf895",
+        "bff22161a5602c7ede0e943b2f8b402255bb0ebb4260cd4143e41ca355328315"
       ],
       "toms_storage-1.20-1.7.1.jar": [
         "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b"
       ]
     },
-    "artifact": "5687f589a41bad02c1980904e17d98e541e9a3e7559985df848d504e11ebf895/toms_storage-1.20-1.7.1-worldold.jar",
+    "artifact": "bff22161a5602c7ede0e943b2f8b402255bb0ebb4260cd4143e41ca355328315/toms_storage-1.20-1.7.1-worldold.jar",
     "filename": "toms_storage-1.20-1.7.1-worldold.jar",
-    "sha256": "5687f589a41bad02c1980904e17d98e541e9a3e7559985df848d504e11ebf895"
+    "sha256": "bff22161a5602c7ede0e943b2f8b402255bb0ebb4260cd4143e41ca355328315"
   },
   "tomsperformantstorage": {
     "aliases": {
