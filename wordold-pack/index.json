@@ -289,6 +289,16 @@
     "filename": "cloth-config-11.1.136-forge.jar",
     "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
   },
+  "cluttered": {
+    "aliases": {
+      "cluttered-[Forge]-3.0.3-1.20.1.jar": [
+        "c910256a0b14a9dd0eb0395201730d12fdd5cb793b5bc3f3ecc58566485f26af"
+      ]
+    },
+    "artifact": "c910256a0b14a9dd0eb0395201730d12fdd5cb793b5bc3f3ecc58566485f26af/cluttered-[Forge]-3.0.3-1.20.1.jar",
+    "filename": "cluttered-[Forge]-3.0.3-1.20.1.jar",
+    "sha256": "c910256a0b14a9dd0eb0395201730d12fdd5cb793b5bc3f3ecc58566485f26af"
+  },
   "cold_sweat": {
     "aliases": {
       "ColdSweat-2.4.5.jar": [
@@ -671,6 +681,46 @@
     "filename": "durabilitytooltip-1.2.0-forge-mc1.20.jar",
     "sha256": "7f5fdc5174d80d0d28a1ba1b2bd8e039f7693a91c93013a7bcdb76ed4d885b91"
   },
+  "easy_npc": {
+    "aliases": {
+      "easy_npc-forge-1.20.1-7.22.2.jar": [
+        "8a5d945c0e0d278166a0dc0470f486691a370def7ec60bf3eae28fa8d7b6296e"
+      ]
+    },
+    "artifact": "8a5d945c0e0d278166a0dc0470f486691a370def7ec60bf3eae28fa8d7b6296e/easy_npc-forge-1.20.1-7.22.2.jar",
+    "filename": "easy_npc-forge-1.20.1-7.22.2.jar",
+    "sha256": "8a5d945c0e0d278166a0dc0470f486691a370def7ec60bf3eae28fa8d7b6296e"
+  },
+  "easy_npc_bundle": {
+    "aliases": {
+      "easy_npc_bundle-forge-1.20.1-7.22.2.jar": [
+        "f528a4d2626d022fbe3dad0e38d64a50f2745401504f43c9ed18b0df2bf6d036"
+      ]
+    },
+    "artifact": "f528a4d2626d022fbe3dad0e38d64a50f2745401504f43c9ed18b0df2bf6d036/easy_npc_bundle-forge-1.20.1-7.22.2.jar",
+    "filename": "easy_npc_bundle-forge-1.20.1-7.22.2.jar",
+    "sha256": "f528a4d2626d022fbe3dad0e38d64a50f2745401504f43c9ed18b0df2bf6d036"
+  },
+  "easy_npc_config_ui": {
+    "aliases": {
+      "easy_npc_config_ui-forge-1.20.1-7.22.2.jar": [
+        "76612b833d529a5ca94bf844a3eae9a9ff590e94a01e4823bb9733a78dbbe569"
+      ]
+    },
+    "artifact": "76612b833d529a5ca94bf844a3eae9a9ff590e94a01e4823bb9733a78dbbe569/easy_npc_config_ui-forge-1.20.1-7.22.2.jar",
+    "filename": "easy_npc_config_ui-forge-1.20.1-7.22.2.jar",
+    "sha256": "76612b833d529a5ca94bf844a3eae9a9ff590e94a01e4823bb9733a78dbbe569"
+  },
+  "easynpc_ftbq_compat": {
+    "aliases": {
+      "easynpc-x-ftb-quests-compat-forge-1.20.1-1.0.2.jar": [
+        "e53c26d80bcb23d0e4114254e43c98074d2a42e8f7630b0351408a199fee12e6"
+      ]
+    },
+    "artifact": "e53c26d80bcb23d0e4114254e43c98074d2a42e8f7630b0351408a199fee12e6/easynpc-x-ftb-quests-compat-forge-1.20.1-1.0.2.jar",
+    "filename": "easynpc-x-ftb-quests-compat-forge-1.20.1-1.0.2.jar",
+    "sha256": "e53c26d80bcb23d0e4114254e43c98074d2a42e8f7630b0351408a199fee12e6"
+  },
   "embeddium": {
     "aliases": {
       "embeddium-0.3.31+mc1.20.1.jar": [
@@ -735,6 +785,16 @@
     "artifact": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d/entityculling-forge-1.12.2-mc1.20.1.jar",
     "filename": "entityculling-forge-1.12.2-mc1.20.1.jar",
     "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
+  },
+  "epicfight": {
+    "aliases": {
+      "epic-fight-20.14.17-mc1.20.1-forge.jar": [
+        "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73"
+      ]
+    },
+    "artifact": "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73/epic-fight-20.14.17-mc1.20.1-forge.jar",
+    "filename": "epic-fight-20.14.17-mc1.20.1-forge.jar",
+    "sha256": "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73"
   },
   "explorerscompass": {
     "aliases": {
@@ -898,6 +958,16 @@
     "artifact": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7/ftb-library-forge-2001.2.13.jar",
     "filename": "ftb-library-forge-2001.2.13.jar",
     "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
+  },
+  "ftbquests": {
+    "aliases": {
+      "ftb-quests-forge-2001.4.22.jar": [
+        "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68"
+      ]
+    },
+    "artifact": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68/ftb-quests-forge-2001.4.22.jar",
+    "filename": "ftb-quests-forge-2001.4.22.jar",
+    "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68"
   },
   "ftbteams": {
     "aliases": {
@@ -1213,13 +1283,16 @@
       "jei-1.20.1-forge-15.56.0.205.jar": [
         "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c"
       ],
+      "jei-1.20.1-forge-15.75.0.244.jar": [
+        "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
+      ],
       "wordold-jei.jar": [
         "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c"
       ]
     },
-    "artifact": "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c/jei-1.20.1-forge-15.56.0.205.jar",
-    "filename": "jei-1.20.1-forge-15.56.0.205.jar",
-    "sha256": "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c"
+    "artifact": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c/jei-1.20.1-forge-15.75.0.244.jar",
+    "filename": "jei-1.20.1-forge-15.75.0.244.jar",
+    "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
   },
   "jeresources": {
     "aliases": {
@@ -1324,6 +1397,9 @@
   },
   "lostcities": {
     "aliases": {
+      "lostcities-1.20-7.5.10.jar": [
+        "384451d2fa46d55063a3c0a451c0ba4e75da3329b1206ff694ca9cb1e5e85e6c"
+      ],
       "lostcities-1.20-7.5.9.jar": [
         "5b7fadbc22feed3ab943b84c3ff98aebd1362d413d9af1dd3aed97de1fab36c2"
       ],
@@ -1331,9 +1407,9 @@
         "5b7fadbc22feed3ab943b84c3ff98aebd1362d413d9af1dd3aed97de1fab36c2"
       ]
     },
-    "artifact": "5b7fadbc22feed3ab943b84c3ff98aebd1362d413d9af1dd3aed97de1fab36c2/lostcities-1.20-7.5.9.jar",
-    "filename": "lostcities-1.20-7.5.9.jar",
-    "sha256": "5b7fadbc22feed3ab943b84c3ff98aebd1362d413d9af1dd3aed97de1fab36c2"
+    "artifact": "384451d2fa46d55063a3c0a451c0ba4e75da3329b1206ff694ca9cb1e5e85e6c/lostcities-1.20-7.5.10.jar",
+    "filename": "lostcities-1.20-7.5.10.jar",
+    "sha256": "384451d2fa46d55063a3c0a451c0ba4e75da3329b1206ff694ca9cb1e5e85e6c"
   },
   "lostcities_autogen": {
     "aliases": {
@@ -1386,6 +1462,16 @@
     "artifact": "65822d9140eeebfc30bb1a7b81e197e6253faa7b3df06cccec589dff85e94e5a/metrocraft-1.0-SNAPSHOT.jar",
     "filename": "metrocraft-1.0-SNAPSHOT.jar",
     "sha256": "65822d9140eeebfc30bb1a7b81e197e6253faa7b3df06cccec589dff85e94e5a"
+  },
+  "mezz_config": {
+    "aliases": {
+      "mezz_config-1.20.1-forge-0.7.1.jar": [
+        "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
+      ]
+    },
+    "artifact": "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c/mezz_config-1.20.1-forge-0.7.1.jar",
+    "filename": "mezz_config-1.20.1-forge-0.7.1.jar",
+    "sha256": "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
   },
   "modernfix": {
     "aliases": {
@@ -1604,6 +1690,16 @@
     "artifact": "2a6c7e0825c69bd38dc1bb1ce8a8d6b097cac835e16e46afaa0f207fb819bb96/radiantgear-forge-2.2.0+1.20.1.jar",
     "filename": "radiantgear-forge-2.2.0+1.20.1.jar",
     "sha256": "2a6c7e0825c69bd38dc1bb1ce8a8d6b097cac835e16e46afaa0f207fb819bb96"
+  },
+  "railways": {
+    "aliases": {
+      "Steam_Rails-1.7.4-forge-mc1.20.1.jar": [
+        "da5cb496b4753decfeaa7963c8b5492ab89da312261d09c9a520a46f07d47960"
+      ]
+    },
+    "artifact": "da5cb496b4753decfeaa7963c8b5492ab89da312261d09c9a520a46f07d47960/Steam_Rails-1.7.4-forge-mc1.20.1.jar",
+    "filename": "Steam_Rails-1.7.4-forge-mc1.20.1.jar",
+    "sha256": "da5cb496b4753decfeaa7963c8b5492ab89da312261d09c9a520a46f07d47960"
   },
   "rarcompat": {
     "aliases": {
@@ -1837,26 +1933,32 @@
       "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar": [
         "b20930c71bc7f78df68289d8fa44299114687ae2b060a90e36d8f2a9494d742b"
       ],
+      "sophisticatedbackpacks-1.20.1-3.26.23.2270.jar": [
+        "1b415f27063ad87dbb65895753344c51107791c3e5d222133660b67287276cdf"
+      ],
       "wordold-sophisticatedbackpacks.jar": [
         "b20930c71bc7f78df68289d8fa44299114687ae2b060a90e36d8f2a9494d742b"
       ]
     },
-    "artifact": "b20930c71bc7f78df68289d8fa44299114687ae2b060a90e36d8f2a9494d742b/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
-    "filename": "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
-    "sha256": "b20930c71bc7f78df68289d8fa44299114687ae2b060a90e36d8f2a9494d742b"
+    "artifact": "1b415f27063ad87dbb65895753344c51107791c3e5d222133660b67287276cdf/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar",
+    "filename": "sophisticatedbackpacks-1.20.1-3.26.23.2270.jar",
+    "sha256": "1b415f27063ad87dbb65895753344c51107791c3e5d222133660b67287276cdf"
   },
   "sophisticatedcore": {
     "aliases": {
       "sophisticatedcore-1.20.1-1.5.42.2509.jar": [
         "e68b948fe5174aa1e149441e6efdb1e593cd6b6a6774049d611a7eecca1c0668"
       ],
+      "sophisticatedcore-1.20.1-1.5.43.2516.jar": [
+        "96f2d3f76e49c245d2a25472a91cd0867aa8c0a96a75ee320023bf3e68f5bb77"
+      ],
       "wordold-sophisticatedcore.jar": [
         "e68b948fe5174aa1e149441e6efdb1e593cd6b6a6774049d611a7eecca1c0668"
       ]
     },
-    "artifact": "e68b948fe5174aa1e149441e6efdb1e593cd6b6a6774049d611a7eecca1c0668/sophisticatedcore-1.20.1-1.5.42.2509.jar",
-    "filename": "sophisticatedcore-1.20.1-1.5.42.2509.jar",
-    "sha256": "e68b948fe5174aa1e149441e6efdb1e593cd6b6a6774049d611a7eecca1c0668"
+    "artifact": "96f2d3f76e49c245d2a25472a91cd0867aa8c0a96a75ee320023bf3e68f5bb77/sophisticatedcore-1.20.1-1.5.43.2516.jar",
+    "filename": "sophisticatedcore-1.20.1-1.5.43.2516.jar",
+    "sha256": "96f2d3f76e49c245d2a25472a91cd0867aa8c0a96a75ee320023bf3e68f5bb77"
   },
   "sophisticatedinventoryinteractions": {
     "aliases": {
@@ -1876,13 +1978,16 @@
       "sophisticatedstorage-1.20.1-1.5.25.2254.jar": [
         "61e0b44a9c243093577574efefc591d39bb0a43ec22f6d6af9cefd72f532a4ca"
       ],
+      "sophisticatedstorage-1.20.1-1.5.28.2262.jar": [
+        "465f6bab942670c9665e342c301a08d3fe67f50dfb3e929f3a6831e6fe48340d"
+      ],
       "wordold-sophisticatedstorage.jar": [
         "61e0b44a9c243093577574efefc591d39bb0a43ec22f6d6af9cefd72f532a4ca"
       ]
     },
-    "artifact": "61e0b44a9c243093577574efefc591d39bb0a43ec22f6d6af9cefd72f532a4ca/sophisticatedstorage-1.20.1-1.5.25.2254.jar",
-    "filename": "sophisticatedstorage-1.20.1-1.5.25.2254.jar",
-    "sha256": "61e0b44a9c243093577574efefc591d39bb0a43ec22f6d6af9cefd72f532a4ca"
+    "artifact": "465f6bab942670c9665e342c301a08d3fe67f50dfb3e929f3a6831e6fe48340d/sophisticatedstorage-1.20.1-1.5.28.2262.jar",
+    "filename": "sophisticatedstorage-1.20.1-1.5.28.2262.jar",
+    "sha256": "465f6bab942670c9665e342c301a08d3fe67f50dfb3e929f3a6831e6fe48340d"
   },
   "sound_physics_remastered": {
     "aliases": {
