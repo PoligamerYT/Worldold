@@ -714,12 +714,13 @@
   "easynpc_ftbq_compat": {
     "aliases": {
       "easynpc-x-ftb-quests-compat-forge-1.20.1-1.0.2.jar": [
-        "e53c26d80bcb23d0e4114254e43c98074d2a42e8f7630b0351408a199fee12e6"
+        "e53c26d80bcb23d0e4114254e43c98074d2a42e8f7630b0351408a199fee12e6",
+        "c66c8029ac50d0dac0556cdcfdf3968839cf23771450b9ed12f79d384ac73531"
       ]
     },
-    "artifact": "e53c26d80bcb23d0e4114254e43c98074d2a42e8f7630b0351408a199fee12e6/easynpc-x-ftb-quests-compat-forge-1.20.1-1.0.2.jar",
+    "artifact": "c66c8029ac50d0dac0556cdcfdf3968839cf23771450b9ed12f79d384ac73531/easynpc-x-ftb-quests-compat-forge-1.20.1-1.0.2.jar",
     "filename": "easynpc-x-ftb-quests-compat-forge-1.20.1-1.0.2.jar",
-    "sha256": "e53c26d80bcb23d0e4114254e43c98074d2a42e8f7630b0351408a199fee12e6"
+    "sha256": "c66c8029ac50d0dac0556cdcfdf3968839cf23771450b9ed12f79d384ac73531"
   },
   "embeddium": {
     "aliases": {
