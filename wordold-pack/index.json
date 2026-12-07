@@ -786,16 +786,6 @@
     "filename": "entityculling-forge-1.12.2-mc1.20.1.jar",
     "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
   },
-  "epicfight": {
-    "aliases": {
-      "epic-fight-20.14.17-mc1.20.1-forge.jar": [
-        "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73"
-      ]
-    },
-    "artifact": "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73/epic-fight-20.14.17-mc1.20.1-forge.jar",
-    "filename": "epic-fight-20.14.17-mc1.20.1-forge.jar",
-    "sha256": "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73"
-  },
   "explorerscompass": {
     "aliases": {
       "ExplorersCompass-1.20.1-1.4.0-forge.jar": [
